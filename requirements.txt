@@ -4,3 +4,5 @@ python-dotenv
 scikit-learn
 chromadb
 pypdf
+groq
+deepeval
