@@ -6,3 +6,4 @@ chromadb
 pypdf
 groq
 deepeval
+tokenizers==0.22.2

@@ -1,6 +1,7 @@
 
 import os
 import hashlib
+import sys
 from pathlib import Path
 
 import chromadb
@@ -204,3 +205,4 @@ if __name__ == "__main__":
 
     except Exception as error:
         print("Document processing error:", error)
+        sys.exit(1)
